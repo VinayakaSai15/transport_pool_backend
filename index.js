@@ -25,7 +25,7 @@ app.use("/api/pools", require("./routes/pools"));
 app.use("/api/pools", require("./routes/messages"));
 
 /* ── Health check ── */
-app.get("/", (req, res) => res.json({ status: "VITPool backend running 🚀" }));
+app.get("/", (req, res) => res.status(200).json({ message: "API is healthy" }));
 
 /* ── Socket.io ── */
 io.use((socket, next) => {
